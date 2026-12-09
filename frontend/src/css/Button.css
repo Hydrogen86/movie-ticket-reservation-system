@@ -1,0 +1,19 @@
+@import url(../index.css);
+
+button {
+    min-height: var(--btn-md);
+    padding: var(--btn-padding-md);
+    font-size: var(--base-font);
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background-color: var(--aurora-green);
+    color: var(--polar-night);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .3rem;
+}

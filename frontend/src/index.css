@@ -8,11 +8,34 @@
   --text-color: #171717;
   --faded-text-color: #434343;
 
+  /* Typography */
+  --xs-font: 0.75rem;    /* 12px */
+  --sm-font: 0.875rem;   /* 14px */
+  --base-font: 1rem;     /* 16px */
+  --md-font: 1.125rem;   /* 18px */
+  --lg-font: 1.25rem;    /* 20px */
+  --xl-font: 1.5rem;     /* 24px */
+  --2xl-font: 2rem;      /* 32px */
+  --3xl-font: 2.5rem;    /* 40px */
+  --4xl-font: 3rem;      /* 48px */
+
   /* COLOR PALLETE */
   --default-white: #ffffff;
   --polar-night: #0B1426;
   --frost-white: #EEF2F6;
   --aurora-green: #3DF5A6;
+
+
+  /* Buttons */
+  --btn-sm: 36px;
+  --btn-md: 44px;
+  --btn-lg: 48px;
+  --btn-xl: 54px;
+
+  --btn-padding-sm: 8px 14px;
+  --btn-padding-md: 10px 20px;
+  --btn-padding-lg: 12px 24px;
+  --btn-padding-xl: 14px 28px;
 }
 
 
@@ -26,4 +49,8 @@
 h1, h2 {
   font-family: var(--header-font);
   font-weight: bold;
+}
+
+body {
+  background-color: var(--polar-night);
 }

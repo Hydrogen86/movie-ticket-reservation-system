@@ -1,11 +1,15 @@
 import React from 'react'
 import { images } from '../assets/assets'
 import '../css/NavBar.css'
+import Button from './Button'
+
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { faBookmark } from '@fortawesome/free-solid-svg-icons'
 
 function NavBar() {
   return (
     <header>
-        <div className="logo">
+        <div className="logo-container">
             <img src={images[0]} alt="company-icon" />
             <span className='company-name'>
                 ROUCH THEATER
@@ -19,7 +23,11 @@ function NavBar() {
             <a href="#">About Us</a>
             <a href="#">Contact Us</a>
         </nav>
-        <button>Book Now</button>
+        <Button
+            id="header__book-btn"
+            text="Book Now"
+            icon={faBookmark}
+        />
     </header>
   )
 }
