@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+  /*FONTS*/
+  --header-font:  "Poppins", sans-serif;
+  --default-font: "Roboto", sans-serif;
+  --text-color: #171717;
+  --faded-text-color: #434343;
+
+  /* COLOR PALLETE */
+  --default-white: #ffffff;
+  --polar-night: #0B1426;
+  --frost-white: #EEF2F6;
+  --aurora-green: #3DF5A6;
+}
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: var(--default-font);
+}
+
+h1, h2 {
+  font-family: var(--header-font);
+  font-weight: bold;
+}
