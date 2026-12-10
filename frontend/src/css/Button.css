@@ -16,4 +16,30 @@ button {
     align-items: center;
     justify-content: center;
     gap: .3rem;
+
+    transition: all .3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 0 10px #3df5a594,
+        0 0 25px #3df5a52e,
+        0 0 45px #3df5a52e
+    ;
+    .icon {
+        animation: scaling 1s ease-in-out infinite;
+    }
+}
+
+@keyframes scaling {
+    0%, 100% {
+        transform: scale(1);
+        color: #7d0707;
+    }
+
+    50% {
+        transform: scale(1.2);
+        color: #7d0707;
+    }
 }

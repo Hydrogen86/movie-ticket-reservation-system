@@ -16,12 +16,12 @@ function NavBar() {
             </span>
         </div>
         <nav>
-            <a href="#">Home</a>
-            <a href="#">Movies</a>
-            <a href="#">Calendar</a>
-            <a href="#">Blog</a>
-            <a href="#">About Us</a>
-            <a href="#">Contact Us</a>
+            <a href="#" className='nav-link'>Home</a>
+            <a href="#" className='nav-link'>Movies</a>
+            <a href="#" className='nav-link'>Calendar</a>
+            <a href="#" className='nav-link'>Blog</a>
+            <a href="#" className='nav-link'>About Us</a>
+            <a href="#" className='nav-link'>Contact Us</a>
         </nav>
         <Button
             id="header__book-btn"

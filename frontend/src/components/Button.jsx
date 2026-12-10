@@ -6,7 +6,7 @@ function Button({ id, type='button', text, icon }) {
   return (
     <button id={id} type={type}>
         {text}
-        <FontAwesomeIcon icon={icon && icon}/>
+        <FontAwesomeIcon className='icon' icon={icon && icon}/>
     </button>
   )
 }
