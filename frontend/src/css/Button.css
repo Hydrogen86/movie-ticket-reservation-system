@@ -19,7 +19,7 @@ button {
     transition: all .3s ease;
 }
 
-button:hover {
+.book-btn:hover {
     transform: translateY(-4px);
     box-shadow:
         0 0 10px #3df5a594,
@@ -34,11 +34,24 @@ button:hover {
 @keyframes scaling {
     0%, 100% {
         transform: scale(1);
-        color: #7d0707;
+        color: var(--warning-red);
     }
 
     50% {
         transform: scale(1.2);
-        color: #7d0707;
+        color: var(--warning-red);
     }
+}
+
+
+.close-form__btn {
+    background-color: transparent;
+    color: var(--text-color);
+    padding: 0;
+    font-size: 2rem;
+    color: var(--warning-red);
+}
+
+.close-form__btn:hover {
+    transform: scale(1.1);
 }

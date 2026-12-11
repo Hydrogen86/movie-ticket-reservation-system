@@ -1,6 +1,8 @@
 import React from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faXmark } from '@fortawesome/free-solid-svg-icons'
+import { faCircleXmark } from '@fortawesome/free-solid-svg-icons'
+import '../css/Form.css'
+import Button from './Button'
 
 
 function Form({ children, onSubmit, onClose }) {
@@ -15,13 +17,11 @@ function Form({ children, onSubmit, onClose }) {
                 className="relative w-full max-w-lg rounded-2xl bg-[var(--frost-white)] p-8 shadow-2xl"
             >
                 {/* Close Button */}
-                <button
-                    type="button"
+                <Button
+                    className="absolute right-4 top-4 text-2x1 close-form__btn"
+                    icon={faCircleXmark}
                     onClick={onClose}
-                    className="absolute right-4 top-4 text-2xl"
-                >
-                    <FontAwesomeIcon icon={faXmark}/>
-                </button>
+                />
 
                 {children}
             </form>

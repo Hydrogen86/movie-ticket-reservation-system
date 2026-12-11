@@ -36,6 +36,7 @@ function NavBar() {
             </nav>
             <Button
                 id="header__book-btn"
+                className="book-btn"
                 text="Book Now"
                 icon={faBookmark}
                 onClick={() => setIsOpen(true)}
@@ -48,26 +49,71 @@ function NavBar() {
                 onSubmit={handleBooking}
                 onClose={() => setIsOpen(false)}
             >
-                <h2 className="mb-6 text-2xl font-bold text-gray-800">
+                <h2 className="text-2xl font-bold text-[var(--text-color)] text-center">
                     Booking Form
                 </h2>
 
-                <input
-                    type="text"
-                    placeholder="Full Name"
-                    required
-                    className="mb-4 w-full rounded-lg border border-gray-300 p-3 text-gray-800 outline-none focus:border-emerald-500"
-                />
-
-                <input
-                    type="email"
-                    placeholder="Email Address"
-                    required
-                    className="mb-4 w-full rounded-lg border border-gray-300 p-3 text-gray-800 outline-none focus:border-emerald-500"
-                />
+                <div className="relative mb-6">
+                    <input
+                        type="text"
+                        name="fullName"
+                        id="fullName"
+                        placeholder=" "
+                        required
+                        className="
+                            peer w-full rounded-lg border border-gray-300
+                            bg-transparent px-3 pt-6 pb-2
+                            text-[var(--text-color)] outline-none
+                            focus:border-emerald-500
+                        "
+                    />
+                    <label
+                        htmlFor="fullName"
+                        className="
+                            absolute left-3 top-1/2 -translate-y-1/2
+                            text-gray-500 transition-all duration-200
+                            peer-focus:top-3 peer-focus:translate-y-0
+                            peer-focus:text-xs peer-focus:text-emerald-600
+                            peer-[:not(:placeholder-shown)]:top-3
+                            peer-[:not(:placeholder-shown)]:translate-y-0
+                            peer-[:not(:placeholder-shown)]:text-xs
+                        "
+                    >
+                        Full Name
+                    </label>
+                </div>
+                <div className="relative mb-6">
+                    <input
+                        type="email"
+                        name="email"
+                        id="email"
+                        placeholder=" "
+                        required
+                        className="
+                            peer w-full rounded-lg border border-gray-300
+                            bg-transparent px-3 pt-6 pb-2
+                            text-[var(--text-color)] outline-none
+                            focus:border-emerald-500
+                        "
+                    />
+                    <label
+                        htmlFor="email"
+                        className="
+                            absolute left-3 top-1/2 -translate-y-1/2
+                            text-gray-500 transition-all duration-200
+                            peer-focus:top-3 peer-focus:translate-y-0
+                            peer-focus:text-xs peer-focus:text-emerald-600
+                            peer-[:not(:placeholder-shown)]:top-3
+                            peer-[:not(:placeholder-shown)]:translate-y-0
+                            peer-[:not(:placeholder-shown)]:text-xs
+                        "
+                    >
+                        Email
+                    </label>
+                </div>
 
                 <Button
-                    className="w-full"
+                    className="w-full book-btn"
                     id="form__book-btn"
                     type = "submit"
                     text="Submit Booking"

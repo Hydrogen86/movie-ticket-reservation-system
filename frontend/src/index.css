@@ -24,6 +24,7 @@
   --polar-night: #0B1426;
   --frost-white: #EEF2F6;
   --aurora-green: #3DF5A6;
+  --warning-red: #7d0707;
 
 
   /* Buttons */
@@ -39,18 +40,23 @@
 }
 
 
-* {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-  font-family: var(--default-font);
-}
+@layer base {
 
-h1, h2 {
-  font-family: var(--header-font);
-  font-weight: bold;
-}
+  * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: var(--default-font);
+  }
 
-body {
-  background-color: var(--polar-night);
+  h1, h2 {
+    font-family: var(--header-font);
+    font-weight: bold;
+    margin-bottom: 1rem;
+  }
+
+  body {
+    background-color: var(--polar-night);
+  }
+
 }
