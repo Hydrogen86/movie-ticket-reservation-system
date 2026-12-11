@@ -49,9 +49,10 @@ button {
     color: var(--text-color);
     padding: 0;
     font-size: 2rem;
-    color: var(--warning-red);
+    color: var(--red);
 }
 
 .close-form__btn:hover {
     transform: scale(1.1);
+    color: var(--warning-red);
 }

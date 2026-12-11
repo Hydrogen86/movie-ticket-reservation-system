@@ -5,7 +5,7 @@ import Button from './Button'
 import Form from './Form'
 
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faBookmark, faCalendarCheck } from '@fortawesome/free-solid-svg-icons'
+import { faBookmark, faCalendarCheck, faCalendar } from '@fortawesome/free-solid-svg-icons'
 
 function NavBar() {
 
@@ -109,6 +109,66 @@ function NavBar() {
                         "
                     >
                         Email
+                    </label>
+                </div>
+                <div className="relative mb-6">
+                    <input
+                        type="number"
+                        name="personHead"
+                        id="personHead"
+                        placeholder=" "
+                        required
+                        className="
+                            peer w-full rounded-lg border border-gray-300
+                            bg-transparent px-3 pt-6 pb-2
+                            text-[var(--text-color)] outline-none
+                            focus:border-emerald-500
+                        "
+                    />
+                    <label
+                        htmlFor="personHead"
+                        className="
+                            absolute left-3 top-1/2 -translate-y-1/2
+                            text-gray-500 transition-all duration-200
+                            peer-focus:top-3 peer-focus:translate-y-0
+                            peer-focus:text-xs peer-focus:text-emerald-600
+                            peer-[:not(:placeholder-shown)]:top-3
+                            peer-[:not(:placeholder-shown)]:translate-y-0
+                            peer-[:not(:placeholder-shown)]:text-xs
+                        "
+                    >
+                        Person Count
+                    </label>
+                </div>
+                <div className="relative mb-6">
+                    <select 
+                        name="item" 
+                        id="item"
+                        className="
+                            peer w-full rounded-lg border border-gray-300
+                            bg-transparent px-3 pt-6 pb-2
+                            text-[var(--text-color)] outline-none
+                            focus:border-emerald-500
+                        "
+                    >
+                        <option value=""></option>
+                        <option value="">Spiderman No Way Home</option>
+                        <option value="">Avenger</option>
+                        <option value="">Avenger II</option>
+                    </select>
+                    <label
+                        htmlFor="item"
+                        className="
+                            absolute left-3 top-1/2 -translate-y-1/2
+                            text-gray-500 transition-all duration-200
+                            peer-focus:top-3 peer-focus:translate-y-0
+                            peer-focus:text-xs peer-focus:text-emerald-600
+                            peer-[:not(:placeholder-shown)]:top-3
+                            peer-[:not(:placeholder-shown)]:translate-y-0
+                            peer-[:not(:placeholder-shown)]:text-xs
+                        "
+                    >
+                        Movies
                     </label>
                 </div>
 
