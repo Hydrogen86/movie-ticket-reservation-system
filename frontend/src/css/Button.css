@@ -49,10 +49,22 @@ button {
     color: var(--text-color);
     padding: 0;
     font-size: 2rem;
-    color: var(--red);
+    color: var(--warning-red);
 }
 
 .close-form__btn:hover {
     transform: scale(1.1);
-    color: var(--warning-red);
+    color: var(--red);
+}
+
+.pg-btn {
+    width: 100px;
+}
+.book-btn__submit {
+    background-color: #008000;
+    color: var(--frost-white);
+}
+.book-btn__submit:hover {
+    transform: translateY(-4px);
+    background-color: #11c811;
 }

@@ -17,6 +17,17 @@ function NavBar() {
         setIsOpen(false)
     }
 
+    // Seat List
+    const seats = Array.from({ length: 32 }, (_, i) => i + 1);
+    const [currentPage, setCurrentPage] = useState(1);
+
+    const seatsPerPage = 16;
+    const totalPages = Math.ceil(seats.length / seatsPerPage);
+
+    const startIndex = (currentPage - 1) * seatsPerPage;
+    const currentSeats = seats.slice(startIndex, startIndex + seatsPerPage);
+
+
   return (
     <>
         <header>
@@ -172,8 +183,69 @@ function NavBar() {
                     </label>
                 </div>
 
+                <div className="space-y-4">
+
+                    {/* Seat Grid */}
+                    <div className="grid grid-cols-4 gap-3 p-3">
+                        {currentSeats.map((seat) => (
+                            <div
+                                className="
+                                    flex items-center justify-center
+                                    rounded-lg border border-gray-300
+                                    bg-white p-3
+                                    text-sm font-semibold text-gray-700
+                                    cursor-pointer
+                                    transition-all duration-200
+                                    hover:bg-emerald-500 hover:text-white
+                                    hover:border-emerald-500
+                                    hover:scale-105
+                                "
+                                key={seat}
+                            >
+                                <span>{`A-${String(seat).padStart(2, '0')}`}</span>
+                            </div>
+                        ))}
+                    </div>
+
+                    {/* Pagination */}
+                    <div className="flex items-center justify-between px-3 mb-4 pagination-btn__container">
+
+                        <button
+                            type="button"
+                            onClick={() => setCurrentPage(prev => prev - 1)}
+                            disabled={currentPage === 1}
+                            className="
+                                pg-btn
+                                disabled:opacity-40 disabled:cursor-not-allowed
+                            "
+                        >
+                            Previous
+                        </button>
+
+                        <span className="text-sm font-medium text-gray-600">
+                            Page {currentPage} of {totalPages}
+                        </span>
+
+                        <button
+                            type="button"
+                            onClick={() => setCurrentPage(prev => prev + 1)}
+                            disabled={currentPage === totalPages}
+                            className="
+                                pg-btn
+                                disabled:opacity-40 disabled:cursor-not-allowed
+                            "
+                        >
+                            Next
+                        </button>
+
+                    </div>
+                </div>
+
                 <Button
-                    className="w-full book-btn"
+                    className="
+                        w-full 
+                        book-btn__submit
+                    "
                     id="form__book-btn"
                     type = "submit"
                     text="Submit Booking"
