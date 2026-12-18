@@ -5,11 +5,18 @@ import '../css/Form.css'
 import Button from './Button'
 
 
-function Form({ children, onSubmit, onClose }) {
+function Form({ children, onSubmit, onClose, isActive,onAnimationEnd  }) {
     return (
         <div
             onClick={onClose}
-            className="fixed inset-0 z-50 flex items-center justify-center bg-black/60"
+            onTransitionEnd={onAnimationEnd}
+            className={`
+                fixed inset-0 z-[1000]
+                flex items-center justify-center
+                bg-black/60
+                transition-all duration-300
+                ${isActive ? 'opacity-100 visible' : 'opacity-0 invisible'}
+            `}
         >
             <form
                 onSubmit={onSubmit}

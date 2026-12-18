@@ -4,18 +4,29 @@ import '../css/NavBar.css'
 import Button from './Button'
 import Form from './Form'
 
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faBookmark, faCalendarCheck, faCalendar } from '@fortawesome/free-solid-svg-icons'
+import { faBookmark, faCalendarCheck } from '@fortawesome/free-solid-svg-icons'
 
 function NavBar() {
 
     const [isOpen, setIsOpen] = useState(false)
+    const [isActive, setIsActive] = useState(false)
 
     const handleBooking = (e) => {
         e.preventDefault()
         console.log("Booking Form Submitted")
-        setIsOpen(false)
     }
+
+    const handleOpen = () => {
+        setIsOpen(true);
+
+        requestAnimationFrame(() => {
+            setIsActive(true);
+        });
+    };
+
+    const handleClose = () => {
+        setIsActive(false);
+    };
 
     // Seat List
     const seats = Array.from({ length: 32 }, (_, i) => i + 1);
@@ -26,6 +37,7 @@ function NavBar() {
 
     const startIndex = (currentPage - 1) * seatsPerPage;
     const currentSeats = seats.slice(startIndex, startIndex + seatsPerPage);
+
 
 
   return (
@@ -50,15 +62,21 @@ function NavBar() {
                 className="book-btn"
                 text="Book Now"
                 icon={faBookmark}
-                onClick={() => setIsOpen(true)}
+                onClick={handleOpen}
             />
         </header>
 
 
         {isOpen && (
             <Form
+                isActive={isActive}
                 onSubmit={handleBooking}
-                onClose={() => setIsOpen(false)}
+                onClose={handleClose}
+                onAnimationEnd={() => {
+                    if (!isActive) {
+                        setIsOpen(false);
+                    }
+                }}
             >
                 <h2 className="text-2xl font-bold text-[var(--text-color)] text-center">
                     Booking Form

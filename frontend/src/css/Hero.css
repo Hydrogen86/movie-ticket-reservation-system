@@ -1,0 +1,12 @@
+#hero-section {
+    background-color: green;
+    width: 100%;
+    height: 850px;
+    padding: 1rem;
+
+    background-image: url('../assets//avengers-doomsday.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
